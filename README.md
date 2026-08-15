@@ -1,46 +1,38 @@
-![header](https://capsule-render.vercel.app/api?type=rounded&height=250&color=gradient&text=Olá,%20eu%20sou%20Aguinr%20Pretti&reversal=false&textBg=false&animation=twinkling&fontSize=50)
+# Olá, eu sou o Aguinir! 👋
 
+Profissional com mais de **15 anos de experiência em infraestrutura** (desde 2008) e **Analista de Frota Pesados**, em transição estratégica para a tecnologia. Unindo bagagem técnica sólida com o poder do código e da Inteligência Artificial.
 
-<div align="center">
-  
-[![Github Stats By Anurag](https://github-readme-stats.vercel.app/api?username=aguinirpretti&show_icons=true&theme=dracula&include_all_commits=true&count_private=true)](https://github.com/aguinirpretti)
+## 🧭 Sobre mim
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
+- 💼 **Analista de Frota Pesados** — aplicando visão analítica a problemas reais
+- 🐧 Entusiasta do **Linux** e da filosofia open source
+- 🐍 Focado em **Python** para automação, análise de dados e **Inteligência Artificial**
+- 🔧 **15+ anos em Infraestrutura de TI** (desde 2008)
+- 📱 Explorando **Flutter** para soluções mobile
+- 🎯 Objetivo: construir soluções inteligentes que unam dados, IA e tecnologia aplicada
 
-</div>
+## 🛠️ Minha Stack
 
-<div align="center" style="display: inline_block"><br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aguinirpretti&layout=compact&theme=dracula)](https://github.com/aguinirpretti)
+## 🎯 Interesses de Desenvolvimento
+- 🧠 **Inteligência Artificial e Machine Learning** — foco em IA aplicada a dados reais
+- 📊 Ciência de Dados voltada a processos operacionais e logística
+- 🤖 Automação inteligente de processos com Python
+- 🐧 Administração de sistemas, DevOps e infraestrutura moderna em Linux
+- 📱 Desenvolvimento mobile com Flutter
 
-</div>
+## 📂 Meus Projetos
+> Confira meus repositórios — de scripts de automação e IA a projetos acadêmicos em ADS.
 
-<div align="center" style="display: inline_block"><br>
+## 📫 Vamos conectar?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aguinirpjr/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aguinirpretti)
 
-## Atualmente estudando <img align="center" alt="Aguinir-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-
-</div>
-
-## Sobre mim
-
-Olá! Meu nome é Aguinir e estou estudando Python atualmente. Sou um desenvolvedor novato apaixonado por aprender e criar projetos com código. Recentemente comecei minha jornada na programação e tenho me dedicado ao Python.
-
-## Meus projetos
-
-Em breve pretendo criar alguns aplicativos e jogos básicos em Python para demonstrar meus conhecimentos em Python. Fique ligado neste espaço para acompanhar meu progresso!
-
-## Interesses
-
-- Aprendizado de máquina  
-- Ciência de dados
-- Inteligência artificial
-
-## Objetivos 
-
-Meu principal objetivo no momento é me tornar um desenvolvedor Python fluente e conquistar minha primeira vaga na área. 
-
-Em longo prazo, pretendo contribuir para projetos open source e me especializar em uma área da tecnologia, como machine learning ou desenvolvimento de aplicativos.
-
-## Contato  
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aguinirpjr/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aguinirpjr@gmail.com)
+---
+⭐ *Obrigado pela visita! Acompanhe minha jornada rumo à Inteligência Artificial.*
