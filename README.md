@@ -4,7 +4,7 @@ Profissional com mais de **15 anos de experiência em infraestrutura** (desde 20
 
 ## 🧭 Sobre mim
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
-- 💼 **Analista de Frota Pesados** — aplicando visão analítica a problemas reais
+- 💼 **Analista de Frota Pesados**, aplicando visão analítica a problemas reais
 - 🐧 Entusiasta do **Linux** e da filosofia open source
 - 🐍 Focado em **Python** para automação, análise de dados e **Inteligência Artificial**
 - 🔧 **15+ anos em Infraestrutura de TI** (desde 2008)
@@ -21,14 +21,14 @@ Profissional com mais de **15 anos de experiência em infraestrutura** (desde 20
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ## 🎯 Interesses de Desenvolvimento
-- 🧠 **Inteligência Artificial e Machine Learning** — foco em IA aplicada a dados reais
+- 🧠 **Inteligência Artificial e Machine Learning**, foco em IA aplicada a dados reais
 - 📊 Ciência de Dados voltada a processos operacionais e logística
 - 🤖 Automação inteligente de processos com Python
 - 🐧 Administração de sistemas, DevOps e infraestrutura moderna em Linux
 - 📱 Desenvolvimento mobile com Flutter
 
 ## 📂 Meus Projetos
-> Confira meus repositórios — de scripts de automação e IA a projetos acadêmicos em ADS.
+> Confira meus repositórios de scripts de automação e IA a projetos acadêmicos em ADS.
 
 ## 📫 Vamos conectar?
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aguinirpjr/)
